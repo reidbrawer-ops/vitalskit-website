@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>VitalsKit for Expo — health charts &amp; consent flow, shipped in an afternoon</title>
+<meta name="description" content="The consent flow, chart components, and optional Supabase sync layer for Expo health apps — the glue layer on top of react-native-healthkit." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand"><span class="brand-mark"></span> VitalsKit</div>
+    <nav class="site">
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">For Expo &amp; React Native developers</div>
+    <h1>Ship health charts in an afternoon, not a sprint.</h1>
+    <p class="lead">
+      The consent flow, chart components, and optional Supabase sync layer for
+      health apps built on Expo — the glue layer on top of the free
+      <code>@kingstinct/react-native-healthkit</code> bindings.
+    </p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#pricing">Get VitalsKit — $99</a>
+      <span class="cta-note">One-time purchase · unlimited apps · 14-day refunds</span>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="mock-card">
+        <div class="mock-label">Score Band · Readiness</div>
+        <svg viewBox="0 0 300 110" width="100%" height="110">
+          <text x="0" y="16" font-size="11" font-weight="700" fill="#5b6570">READINESS</text>
+          <text x="0" y="52" font-size="34" font-weight="800" fill="#2f6fed">72</text>
+          <rect x="130" y="30" width="86" height="20" rx="10" fill="#f4f6f8"/>
+          <text x="173" y="44" font-size="11" font-weight="700" fill="#5b6570" text-anchor="middle">3 below avg</text>
+          <rect x="0" y="70" width="300" height="4" rx="2" fill="#eaeef2"/>
+          <rect x="0" y="70" width="90" height="4" rx="2" fill="#c7d6fb"/>
+          <line x1="150" y1="62" x2="150" y2="80" stroke="#9aa3ad" stroke-width="2"/>
+          <circle cx="14" cy="72" r="7" fill="#2f6fed"/>
+          <text x="0" y="100" font-size="11" fill="#5b6570">72</text>
+          <text x="140" y="100" font-size="11" fill="#5b6570" text-anchor="middle">75</text>
+          <text x="290" y="100" font-size="11" fill="#5b6570" text-anchor="end">78</text>
+        </svg>
+      </div>
+      <div class="mock-card">
+        <div class="mock-label">Metric Trend · HRV</div>
+        <svg viewBox="0 0 300 110" width="100%" height="110">
+          <text x="0" y="16" font-size="11" font-weight="700" fill="#5b6570">HRV</text>
+          <text x="0" y="46" font-size="26" font-weight="800" fill="#111417">60.4</text>
+          <text x="66" y="46" font-size="13" fill="#5b6570">ms</text>
+          <rect x="0" y="60" width="300" height="24" fill="#eef2fd"/>
+          <line x1="0" y1="72" x2="300" y2="72" stroke="#c7d6fb" stroke-width="1" stroke-dasharray="3 3"/>
+          <polyline points="0,90 20,55 40,60 60,45 80,50 100,75 120,95 140,100 160,90 180,70 200,58 220,50 240,60 260,45 280,52 300,65"
+                    fill="none" stroke="#2f6fed" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Everything the health-data UI layer needs</h2>
+    <p class="section-lead">
+      Hand-rolled <code>react-native-svg</code> — no charting library dependency.
+      Every component is data-in, pixels-out: no HealthKit connection required to
+      build the screen.
+    </p>
+    <div class="grid">
+      <div class="feature">
+        <h3>7 chart components</h3>
+        <p>Sparkline, Score Band, Metric Trend, Resting Heart Rate, Sleep Stages, Weekly Bars, Period Comparison — full light/dark theming, accessibility labels, and empty states built in.</p>
+      </div>
+      <div class="feature">
+        <h3>Consent flow</h3>
+        <p>A pre-permission explainer screen, a graceful skip, and a hook that correctly handles HealthKit's quirky (by design) read-denial invisibility.</p>
+      </div>
+      <div class="feature">
+        <h3>Optional Supabase sync</h3>
+        <p>An RLS-enabled schema and a sync hook for when you actually need health data off-device — most apps don't, and the docs say when.</p>
+      </div>
+      <div class="feature">
+        <h3>Pure, tested math</h3>
+        <p>Band statistics, moving averages, and ISO-week rollups as unit-tested pure functions — null-safe, gap-aware, no surprises.</p>
+      </div>
+      <div class="feature">
+        <h3>Complete example app</h3>
+        <p>Every component in a working Expo gallery, deterministic sample data, and a real HealthKit integration you can run on a device.</p>
+      </div>
+      <div class="feature">
+        <h3>Full documentation</h3>
+        <p>Getting started, every chart's props, plain-English App Review notes, and a guide to when (and when not) to sync health data at all.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="section-lead">One purchase. No per-app fees, no subscription required to keep using what you bought.</p>
+    <div class="price-card">
+      <div>
+        <div class="amount"><span class="was">$149</span>$99</div>
+        <div class="terms">Launch price this month · $149 regular</div>
+        <ul class="price-includes">
+          <li>Unlimited apps, one developer/team license (up to 5 devs)</li>
+          <li>Full source included</li>
+          <li>12 months of updates</li>
+          <li>14-day no-questions refund</li>
+        </ul>
+      </div>
+      <a class="btn btn-primary" href="#">Buy on Lemon Squeezy</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>FAQ</h2>
+
+    <details class="faq">
+      <summary>Does this work in Expo Go?</summary>
+      <p>No. HealthKit requires a native entitlement Expo Go doesn't have. You need a dev client build (<code>npx expo prebuild &amp;&amp; npx expo run:ios</code>) — the same requirement as any HealthKit integration, not specific to VitalsKit.</p>
+    </details>
+
+    <details class="faq">
+      <summary>How does this relate to @kingstinct/react-native-healthkit?</summary>
+      <p>That library is the free, excellent HealthKit binding — typed access to read/write HealthKit data. VitalsKit doesn't replace or compete with it; it's the layer on top that turns raw samples into charts, a consent screen, and an optional sync schema. You need both.</p>
+    </details>
+
+    <details class="faq">
+      <summary>Does this guarantee App Review approval?</summary>
+      <p>No. Nothing can guarantee that — approval depends on your specific purpose strings, your actual data use, and Apple's guidelines at the time you submit. The docs include plain-English notes on what we paid attention to shipping our own health app, not a compliance guarantee.</p>
+    </details>
+
+    <details class="faq">
+      <summary>What's the license?</summary>
+      <p>One purchase covers one developer or team of up to 5 developers, unlimited end products you ship. Source is yours to modify. You may not resell, redistribute, or repackage the source or components as a competing kit or template. Full text ships with the download and is summarized on our <a href="terms.html">Terms</a> page.</p>
+    </details>
+
+    <details class="faq">
+      <summary>Refund policy?</summary>
+      <p>14 days, no questions asked, if it's not a fit. See our <a href="refund-policy.html">Refund Policy</a>.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="links">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="refund-policy.html">Refund Policy</a>
+      <a href="support.html">Support</a>
+    </div>
+    <div class="copyright">© 2026 VitalsKit. All rights reserved.</div>
+  </div>
+</footer>
+
+</body>
+</html>
